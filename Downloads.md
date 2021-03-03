@@ -1,5 +1,7 @@
 This is where all the current versions of Oxword Fictionary can be downloaded.
 
+Note: Your phone will probably ask you several times if you want to download and install these files. That's normal and OK, just keep choosing to trust it and continue with the installation, it'll let you eventually.
+
 | Version        | Android                                | iOS                                |
 |  ------------- |  ------------------------------------  | ---------------------------------  |
-| test           | [android test](Releases/fake_word_dictionary_android_beta.apk)         | [iOS test](Releases/beta.txt)         |
+| test           | [android test](Releases/beta.txt)      | [iOS test](Releases/beta.txt)      |
