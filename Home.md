@@ -1,3 +1,3 @@
 Welcome to the Oxword Fictionary wiki!
 
-Check out our [Downloads](Downloads.md) page!
+Check out our [Downloads](Downloads) page!
