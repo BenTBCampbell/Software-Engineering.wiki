@@ -4,12 +4,12 @@ Note: Your phone will probably ask you several times if you want to download and
 
 ### Quick Links
 
-[Latest Android Version](Releases/beta.txt) (test)
+Latest Android Version: [demo](Releases/fictionary_demo_android.apk)
 
-[Latest iOS Version](Releases/beta.txt) (test)
+<!--[Latest iOS Version](Releases/beta.txt) (test)-->
 
 ### All Versions
 
-| Version        | Android                                | iOS                                |
-|  ------------- |  ------------------------------------  | ---------------------------------  |
-| test           | [android test](Releases/beta.txt)      | [iOS test](Releases/beta.txt)      |
+| Version        | Android                                |
+|  ------------- |  ------------------------------------  |
+| demo           | [android demo](Releases/fictionary_demo_android.apk)      |
