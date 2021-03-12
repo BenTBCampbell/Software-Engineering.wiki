@@ -4,7 +4,7 @@ Note: Your phone will probably ask you several times if you want to download and
 
 ### Quick Links
 
-Latest Android Version: [0.1 demo](Releases/fictionary_demo_android.apk)
+Latest Android Version: [0.1 demo](https://github.com/BenTBCampbell/Software-Engineering/releases/download/v0.1-demo/fictionary_v0.1-demo_android.apk)
 
 <!--[Latest iOS Version](Releases/beta.txt) (test)-->
 
@@ -12,4 +12,4 @@ Latest Android Version: [0.1 demo](Releases/fictionary_demo_android.apk)
 
 | Version        | Android                                |
 |  ------------- |  ------------------------------------  |
-| 0.1 (demo)     | [android demo](releases/download/v0.1-demo/fictionary_v0.1-demo_android.apk)      |
+| 0.1 (demo)     | [android demo](https://github.com/BenTBCampbell/Software-Engineering/releases/download/v0.1-demo/fictionary_v0.1-demo_android.apk)      |
