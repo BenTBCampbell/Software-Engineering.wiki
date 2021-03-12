@@ -12,4 +12,4 @@ Latest Android Version: [0.1 (demo)](https://github.com/BenTBCampbell/Software-E
 
 | Version        | Android                                |
 |  ------------- |  ------------------------------------  |
-| 0.1 (demo)     | [android demo](https://github.com/BenTBCampbell/Software-Engineering/releases/download/v0.1-demo/fictionary_v0.1-demo_android.apk)      |
+| 0.1 (demo)     | [v0.1-demo_anroid.apk](https://github.com/BenTBCampbell/Software-Engineering/releases/download/v0.1-demo/fictionary_v0.1-demo_android.apk)      |
