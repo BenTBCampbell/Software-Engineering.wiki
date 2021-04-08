@@ -1,4 +1,4 @@
-[2br-2b](https://github.com/2br-2b) was kind enough to set up our app on F-droid for us, which allows the app to get automatic updates. Here are the instructions he wrote for setting up automatic updated with F-Droid:
+[2br-2b](https://github.com/2br-2b) was kind enough to set up our app on F-droid for us, which allows the app to get automatic updates. Here are the instructions he wrote for setting up automatic updates with F-Droid:
 
 To install this app and receive updates:
 
