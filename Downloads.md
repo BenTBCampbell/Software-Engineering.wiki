@@ -10,7 +10,7 @@ Note: Your phone will probably ask you several times if you want to download and
 
 | Version                | Description                                       | Android  Download                                                        |
 | :--                    | :--                                               | :--                                                                      |
-| v1.0 basic features    | Better UI, Searching                              | [fictionary-v1.0-basic-features.apk][fictionary-v1.0.apk] |
+| v1.0 basic features    | Better UI, Searching                              | [fictionary-v1.0.apk][fictionary-v1.0.apk] |
 | v0.2 demo (patch 1)    | Fix security issue                                | [fictionary-v0.2-demo.apk][fictionary-v0.2-demo.apk]                     |
 | v0.1 demo              | Basic features: adding words, viewing other words | No Download (obselete)                                                   |
 
